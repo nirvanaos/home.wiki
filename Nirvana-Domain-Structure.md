@@ -1,5 +1,3 @@
-# Nirvana Domain Structure
-
 ## System Domain
 
 Each Nirvana installation on a particular system is a system domain.
