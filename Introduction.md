@@ -3,13 +3,14 @@
 "Nirvana" is a research open-source project of the operating system,
 based on some new principles.
 
-<div class="note">
+---
+**NOTE**
 
 If you are afraid of the words "operating system", you can consider it
 as just a framework, especially since the current implementation of the
 Nirvana core works over the Windows host.
 
-</div>
+---
 
 ## Key features
 
@@ -289,26 +290,7 @@ For porting to a new host, the new Port library has to be created.
 
 ## Current state
 
-Development is still at the pre-MVP stage. Currently are implemented:
-
-- Runtime library
-
-- Memory manager
-
-- Scheduler
-
-- The IDL compiler
-
-- Object-oriented access to file system as a part of the CORBA Naming
-  Service.
-
-All that you can do currently is build and run tests.
-
-The main supermodule for building with MS Visual Studio 2019 is
-[here](https://github.com/nirvanaos/nirvana.vc).
-
-Also you can have a look on [IDL compiler front-end
-library](https://github.com/nirvanaos/idlfe).
+Development is still at the pre-MVP stage.
 
 I'm very interested in the enthusiasts who will help me in the
 development. If you want to participate, e-mail me:
