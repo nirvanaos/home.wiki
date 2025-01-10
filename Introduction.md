@@ -56,23 +56,17 @@ other Nirvana systems but also with any other CORBA implementations.
 The Nirvana objects may seamless call remote objects from other CORBA
 implementations and vice versa.
 
-### Service Oriented Architecture
+### Implicit multitasking
 
 You do not have processes. You can not create threads. You do not use
-mutexes or other synchronization objects. Your code just processes
-requests.
+mutexes or other synchronization objects.
 
-A Nirvana application does not have a `main()` function that does all
-the work. You have to create a class instead.
-
-    class MyCoolProgram {
-    public:
-      int main (std::vector <std::string> args);
-    };
+Threads are created by the system and assigned to work automatically
+in such a way that two threads never have simultaneous access to the same memory area.
 
 ### Real-Time
 
-Many years ago, software was divided into package processing and
+Many years ago, software was divided into the batch processing and
 real-time systems. Today this division is obsolete. I hope that each
 interactive system is a real-time system because it has to react to user
 input at an acceptable time. Because of this, Nirvana was designed as a

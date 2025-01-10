@@ -15,6 +15,8 @@ encoded string. Any locale code page may be used inside the class code.
 But, when a string is passed across the interface boundary, it must be
 UTF-8 encoded.
 
+All strings passed to and from the system API are also considered as UTF-8 encoded.
+
 ## Wide Character
 
 IDL `wchar` type is mapped to C++ `wchar_t` type, which in Nirvana
